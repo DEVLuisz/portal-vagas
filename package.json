@@ -1,0 +1,28 @@
+{
+  "name": "portal-vagas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portal interno de vagas do Grupo Ravanello (cadastro, edição, exclusão e histórico).",
+  "type": "module",
+  "main": "server/app.js",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "start": "node server/app.js",
+    "build": "npm ci --prefix web --include=dev && npm run build --prefix web",
+    "criar-usuario": "node scripts/criar-usuario.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "compression": "^1.8.2",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.5.1",
+    "helmet": "^8.1.0",
+    "multer": "^2.1.1",
+    "mysql2": "^3.15.3",
+    "nodemailer": "^10.6.1",
+    "sharp": "^0.34.5"
+  }
+}

@@ -1,0 +1,13 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+*.bak*
+logs
+*.log
+logins-iniciais.txt
+db/hostinger/senha-*.txt
+db/hostinger/usuarios.sql
+web/src/assets/fonts/*
+!web/src/assets/fonts/LEIA-ME.md
